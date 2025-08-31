@@ -494,7 +494,7 @@
                 const userExpenses = localStorage.getItem(`expenses_${username}`);
                 const userCategories = localStorage.getItem(`categories_${username}`);
 
-                expenses = userExpenses ? JSON.parse(userExpenses) : [ { id: 1, amount: 500, category: 'Food', date: '2025-08-30', note: 'Welcome dinner!' } ];
+                expenses = userExpenses ? JSON.parse(userExpenses) : [];
                 categories = userCategories ? JSON.parse(userCategories) : [
                     { id: 1, name: 'Food', icon: '🍕' }, { id: 2, name: 'Travel', icon: '✈️' },
                     { id: 3, name: 'Rent', icon: '🏠' }, { id: 4, name: 'Shopping', icon: '🛍️' },
